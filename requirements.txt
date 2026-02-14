@@ -1,0 +1,11 @@
+# Telegram Bot
+aiogram>=3.13.0
+
+# PostgreSQL (async driver)
+asyncpg>=0.30.0
+
+# Environment & config
+python-dotenv>=1.0.0
+
+# Background tasks
+apscheduler>=3.10.0
